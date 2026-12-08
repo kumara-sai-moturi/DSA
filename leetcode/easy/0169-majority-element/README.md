@@ -10,6 +10,8 @@ The majority element is the element that appears more than `⌊n / 2⌋` times. 
 
  
 
+Original
+Python3
  **Example 1:** 
 
 ```
@@ -42,9 +44,9 @@ Output: 2
 ## Solution
 
 **Language:** Python  
-**Runtime:** 11 ms (beats 59.99%)  
-**Memory:** 21.5 MB (beats 76.88%)  
-**Submitted:** 2026-11-07T15:41:56.814Z  
+**Runtime:** 10 ms (beats 66.37%)  
+**Memory:** 21.2 MB (beats 96.54%)  
+**Submitted:** 2026-12-08T01:10:35.980Z  
 
 ```py
 class Solution:
