@@ -10,6 +10,8 @@ Given an integer array `nums`, move all `0`'s to the end of it while maintaining
 
  
 
+Original
+Python3
  **Example 1:** 
 
 ```
@@ -40,9 +42,9 @@ Output: [0]
 ## Solution
 
 **Language:** Python  
-**Runtime:** 6 ms (beats 44.99%)  
-**Memory:** 20.4 MB (beats 89.72%)  
-**Submitted:** 2026-10-16T01:38:54.811Z  
+**Runtime:** 4 ms (beats 68.91%)  
+**Memory:** 20.4 MB (beats 56.57%)  
+**Submitted:** 2026-12-09T11:25:03.239Z  
 
 ```py
 class Solution:
@@ -51,11 +53,11 @@ class Solution:
         j = 0
         for i in range(n):
             if(nums[i]!=0):
-                temp = nums[j]
-                nums[j] = nums[i]
-                nums[i] = temp
-                j += 1
-        return nums
+                if(i!=j):
+                    nums[i],nums[j] = nums[j],nums[i]
+                j+=1
+            
+
 
         
 ```
