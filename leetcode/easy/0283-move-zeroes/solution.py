@@ -4,10 +4,10 @@ class Solution:
         j = 0
         for i in range(n):
             if(nums[i]!=0):
-                temp = nums[j]
-                nums[j] = nums[i]
-                nums[i] = temp
-                j += 1
-        return nums
+                if(i!=j):
+                    nums[i],nums[j] = nums[j],nums[i]
+                j+=1
+            
+
 
         
