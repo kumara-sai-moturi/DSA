@@ -44,9 +44,9 @@ Output: 2
 ## Solution
 
 **Language:** Python  
-**Runtime:** 10 ms (beats 66.37%)  
-**Memory:** 21.2 MB (beats 96.54%)  
-**Submitted:** 2026-12-08T01:10:35.980Z  
+**Runtime:** 10 ms (beats 66.14%)  
+**Memory:** 21.4 MB (beats 63.54%)  
+**Submitted:** 2026-12-13T11:37:01.220Z  
 
 ```py
 class Solution:
