@@ -39,8 +39,8 @@ Output: [1,2,3,4,8,12,11,10,9,5,6,7]
 
 **Language:** Python  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 19.1 MB (beats 88.43%)  
-**Submitted:** 2026-12-17T06:41:23.856Z  
+**Memory:** 19.1 MB (beats 67.67%)  
+**Submitted:** 2026-12-21T16:29:46.416Z  
 
 ```py
 class Solution:
