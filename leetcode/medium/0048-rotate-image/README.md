@@ -11,7 +11,7 @@ You have to rotate the image **in-place**, which means you have to modify the in
  
 
 Original
-Java
+Python3
  **Example 1:** 
 
 ```
@@ -38,39 +38,22 @@ Output: [[15,13,2,5],[14,3,4,1],[12,6,8,9],[16,7,10,11]]
 
 ## Solution
 
-**Language:** Java  
+**Language:** Python  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 42.9 MB (beats 91.00%)  
-**Submitted:** 2026-12-26T16:15:42.304Z  
+**Memory:** 19.2 MB (beats 63.29%)  
+**Submitted:** 2026-12-27T05:15:39.821Z  
 
-```java
-class Solution {
-    public void rotate(int[][] matrix) {
-        int n = matrix.length;
-        for(int i=0;i<n;i++){
-            for(int j =i+1;j<n;j++){
-                swap(i,j,matrix);
-            }
-        }
-        for(int i=0;i<n;i++){
-            int left = 0;
-            int right = n-1;
-            while(left<right){
-                int temp = matrix[i][left];
-                matrix[i][left] = matrix[i][right];
-                matrix[i][right] = temp;
-                left++;
-                right--;
-            }
-        }
+```py
+class Solution:
+    def rotate(self, matrix: list[list[int]]) -> None:
+        n = len(matrix)
+        for i in range(n):
+            for j in range(i+1,n):
+                matrix[i][j],matrix[j][i] = matrix[j][i],matrix[i][j]
+        for i in range(n):
+            matrix[i].reverse()
+        
 
-    }
-    public static void swap(int i,int j,int matrix[][]){
-        int temp = matrix[i][j];
-        matrix[i][j] = matrix[j][i];
-        matrix[j][i] = temp;
-    }
-}
 ```
 
 ---
