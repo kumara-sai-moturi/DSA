@@ -8,6 +8,8 @@ Given an integer array of size `n`, find all elements that appear more than `⌊
 
  
 
+Original
+Python3
  **Example 1:** 
 
 ```
@@ -36,19 +38,19 @@ Output: [1,2]
 
  **Constraints:** 
 
-- 1 <= nums.length <= 5 * 104
-- -109 <= nums[i] <= 109
+- `1 <= nums.length <= 5 * 104`
+- `-109 <= nums[i] <= 109`
 
  
 
- **Follow up:**  Could you solve the problem in linear time and in `O(1)` space?
+ **Follow up:** Could you solve the problem in linear time and in `O(1)` space?
 
 ## Solution
 
 **Language:** Python  
-**Runtime:** 6 ms (beats 72.49%)  
-**Memory:** 22.4 MB (beats 72.30%)  
-**Submitted:** 2026-10-30T02:32:49.198Z  
+**Runtime:** 5 ms (beats 83.85%)  
+**Memory:** 22.2 MB (beats 96.21%)  
+**Submitted:** 2026-12-30T14:11:41.100Z  
 
 ```py
 class Solution:
