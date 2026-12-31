@@ -10,13 +10,15 @@ Each child is assigned a rating value given in the integer array `ratings`.
 
 You are giving candies to these children subjected to the following requirements:
 
-- Each child must have at least one candy.
-- Children with a higher rating get more candies than their neighbors.
+- Each child must have **at least** one candy.
+- Children with a **higher** rating get more candies than their neighbors.
 
-Return the  **minimum**  number of candies you need to have to distribute the candies to the children.
+Return the **minimum** number of candies you need to have to distribute the candies to the children.
 
  
 
+Original
+Java
  **Example 1:** 
 
 ```
@@ -40,15 +42,15 @@ The third child gets 1 candy because it satisfies the above two conditions.
 
  **Constraints:** 
 
-- 1 <= n == ratings.length <= 5 * 104
-- 0 <= ratings[i] <= 5 * 104
+- `1 <= n == ratings.length <= 5 * 104`
+- `0 <= ratings[i] <= 5 * 104`
 
 ## Solution
 
 **Language:** Java  
-**Runtime:** 4 ms (beats 41.02%)  
-**Memory:** 51.9 MB (beats 74.37%)  
-**Submitted:** 2026-11-06T13:07:02.004Z  
+**Runtime:** 4 ms (beats 87.88%)  
+**Memory:** 52.1 MB (beats 13.39%)  
+**Submitted:** 2026-12-31T07:09:33.481Z  
 
 ```java
 class Solution {
