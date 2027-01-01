@@ -13,7 +13,7 @@ You must solve this problem without using the library's sort function.
  
 
 Original
-Python3
+Java
  **Example 1:** 
 
  **Input:** nums = [2,0,2,1,1,0]
@@ -48,29 +48,37 @@ The array has one each of 0, 1, and 2, arranged in-place in the order 0, 1, 2.
 
 ## Solution
 
-**Language:** Python  
+**Language:** Java  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 19.3 MB (beats 26.46%)  
-**Submitted:** 2026-12-29T11:11:56.302Z  
+**Memory:** 43.7 MB (beats 8.00%)  
+**Submitted:** 2027-01-01T15:25:39.019Z  
 
-```py
-class Solution:
-    def sortColors(self, nums: list[int]) -> None:
-        l = 0
-        m = 0
-        h = len(nums)-1
-        while(m<=h):
-            if(nums[m]==0):
-                nums[l],nums[m] = nums[m],nums[l]
-                l+=1
-                m+=1
-            elif(nums[m]==1):
-                m+=1
-            else:
-                nums[h],nums[m] = nums[m],nums[h]
-                h-=1
-                
-        
+```java
+class Solution {
+    public void sortColors(int[] nums) {
+        int n = nums.length;
+        int left = 0;
+        int mid = 0;
+        int right = n-1;
+        while(mid<=right){
+            if(nums[mid] == 0){
+                swap(left,mid,nums);
+                left++;
+                mid++;
+            }else if(nums[mid]==1){
+                mid++;
+            }else{
+                swap(right,mid,nums);
+                right--;
+            }
+        }
+    }
+    public static void swap(int a,int b,int nums[]){
+        int temp = nums[a];
+        nums[a] = nums[b];
+        nums[b] = temp;
+    }
+}
 ```
 
 ---
